@@ -1,4 +1,4 @@
-# Membros
+## Membros
 1. [Gabriel Nigro](https://github.com/gabriel-nigro)
 2.
 3.
@@ -8,4 +8,4 @@
 7.
 8.
 
-# Horários
+## Horários
