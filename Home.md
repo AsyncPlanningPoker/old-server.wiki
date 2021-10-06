@@ -2,7 +2,7 @@
 1. [Bruno Reis Galindo](https://github.com/bruzin123456)
 2. [Gabriel Nigro](https://github.com/gabriel-nigro)
 3. [Jessi Leandro Castro](https://github.com/jessiLeandro)
-4. [Natalia Vares](https://github.com/nataliavares)
+4. [Natalia Leite Vares](https://github.com/nataliavares)
 5.
 6.
 7.
