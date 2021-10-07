@@ -2,6 +2,7 @@
 **Participação nas atividades:**
 
 [04/10/2021] - Definição da arquitetura e tecnologias
+
 [06/10/2021] - Definição de tarefas a serem feitas pelo time.
 
 **Desenvolvimento pareado:** (Vitor - Live Share)
