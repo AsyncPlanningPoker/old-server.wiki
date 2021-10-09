@@ -11,4 +11,4 @@
 
 **Desenvolvimento individual:**
 
-[08/10/2021] - Atualização do layout e adição de validadores na tela de login e signup.
+[08/10/2021] - Atualização do layout e adição de validadores na tela de login e sign up.
