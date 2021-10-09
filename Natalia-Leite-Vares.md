@@ -1,5 +1,14 @@
-## 1º Ciclo
+# 1° Clico
+**Participação nas atividades:**
 
-**Contribuições**
+[04/10/2021] - Definição da arquitetura e tecnologias
 
-1. 
+[06/10/2021] - Definição de tarefas a serem feitas pelo time.
+
+**Desenvolvimento pareado:** (Vitor - Live Share)
+
+[06/10/2021] - Primeiros passos do back-end do projeto
+
+**Desenvolvimento individual:**
+
+
