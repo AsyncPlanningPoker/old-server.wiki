@@ -11,4 +11,4 @@
 
 **Desenvolvimento individual:**
 
-
+[09/10/2021] - Implementação de modelo de dados armazenados no pokers e nas histórias
