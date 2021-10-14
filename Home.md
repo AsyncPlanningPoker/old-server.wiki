@@ -4,7 +4,7 @@
 3. [Jessi Leandro Castro](https://github.com/jessiLeandro)
 4. [Natalia Leite Vares](https://github.com/nataliavares)
 5. [Edson Gomes Martinelli](https://github.com/EdsonMartinelli)
-6.
+6. [Vitor Medeiros](https://github.com/HeyCenturies)
 7.
 8.
 
