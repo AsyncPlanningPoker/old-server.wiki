@@ -12,4 +12,8 @@
 
 **Desenvolvimento individual:**
 
-[09/10/2021] - Initial Commit + CRUD
+[06/10/2021] - Initial Commit + CRUD
+
+# 2° Ciclo
+
+[14/10/2021] - Controllers e Routers para Story
