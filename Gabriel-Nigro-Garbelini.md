@@ -13,3 +13,10 @@
 
 [07/10/2021] - Autenticação com json web tokens (JWT) e middleware que "protege" as rotas que necessitam de autenticação. Padronização de código via ESLint.
 
+# 2° Clico
+
+**Desenvolvimento individual:**
+
+[13/10/2021] - Estudo dos testes automatizados em node
+ 
+[14/10/2021] - Testes automatizados com Jest e supertest
