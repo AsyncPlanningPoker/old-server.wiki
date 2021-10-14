@@ -21,3 +21,7 @@
 **Desenvolvimento pareado:** (Jessi, Eugênio, Edson)
 
 [13/10/2021] - No dia 13 foi desenvolvido finalizada a tela de login e signUp, para isso foi adicionado validadores nos formulaários, e foi feita a integração com a API, ao submeter o formulário de login e a API retornar o token salvamos o mesmo em localstorage e redirecionamos para home, criamos o roteamento da aplicação e um guarda de rota que impede que o usuário acesse home enquando não estiver autenticado, quando esiver o mesmo não poderá acessar login nem signUp. [commit](https://github.com/LabEs-2021-03/planning-poker-front/commit/9f9286468db915e4afd7f9a6c8228154cff80bfd).
+
+**Contribuições individuais**
+
+[13/10/2021] - Devido a problemas de recurso alguns alunos nã conseguiram executar o server e o front sumutaneamente, para resolver este problema fiz o deploy da api no heroku (serviso de hospedagem), para isso foi necessária adicionar algumas configurações, fazer algumas alterações no código, criar migrações etc, foi feito apenas para a tabela de usuário no primeiro momento. [commit](https://github.com/LabEs-2021-03/planning-poker-server/commit/7e529dc319e99a8876caf15d22af1758d6f5513e)
