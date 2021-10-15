@@ -24,4 +24,6 @@
 
 **Contribuições individuais**
 
-[13/10/2021] - Devido a problemas de recurso alguns alunos nã conseguiram executar o server e o front sumutaneamente, para resolver este problema fiz o deploy da api no heroku (serviso de hospedagem), para isso foi necessária adicionar algumas configurações, fazer algumas alterações no código, criar migrações etc, foi feito apenas para a tabela de usuário no primeiro momento. [commit](https://github.com/LabEs-2021-03/planning-poker-server/commit/7e529dc319e99a8876caf15d22af1758d6f5513e)
+[13/10/2021] - Devido a problemas de recurso alguns alunos nã conseguiram executar o server e o front sumutaneamente, para resolver este problema fiz o deploy da api no heroku (serviso de hospedagem), para isso foi necessária adicionar algumas configurações, fazer algumas alterações no código, criar migrações etc, foi feito apenas para a tabela de usuário no primeiro momento. [commit](https://github.com/LabEs-2021-03/planning-poker-server/commit/7e529dc319e99a8876caf15d22af1758d6f5513e).
+
+[15/10/2021] - Estudo e implementação de interceptor no porjeto para adicionar Authorization no header das requisições. Correção de alguns erros. Adição de font customizada no projeto e template para pull request. [Pull request](https://github.com/LabEs-2021-03/planning-poker-front/pull/10)
