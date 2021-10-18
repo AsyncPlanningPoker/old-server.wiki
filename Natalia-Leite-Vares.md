@@ -12,3 +12,13 @@
 **Desenvolvimento individual:**
 
 [09/10/2021] - Implementação de modelo de dados armazenados no pokers e nas histórias
+
+# 2° Clico
+
+**Desenvolvimento pareado:**
+
+[13/10/2021] - Execução do projeto com as implementações de modelos e definição de próximos passos
+
+**Desenvolvimento individual:**
+
+[18/10/2021] - Controllers para Poker
