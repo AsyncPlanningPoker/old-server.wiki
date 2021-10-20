@@ -20,3 +20,8 @@
 [13/10/2021] - Estudo dos testes automatizados em node
  
 [14/10/2021] - Testes automatizados com Jest e supertest
+
+# 3° Clico
+[18/10/2021] - Aula Docker && merge da branch heroku para develop
+
+[20/10/2021] - Review e merge dos pull requests
