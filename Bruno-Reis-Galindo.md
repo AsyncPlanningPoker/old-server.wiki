@@ -8,3 +8,7 @@
 **Desenvolvimento pareado:** (Vitor - Live Share)
 
 [06/10/2021] - Primeiros passos do back-end do projeto / Configuração de ambiente de desenvolvimento e familiarização com Node.js
+
+# 2° Ciclo
+
+[17/10/2021] - Ajustes criação de usuário autenticação
