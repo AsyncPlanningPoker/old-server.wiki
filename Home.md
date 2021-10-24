@@ -5,7 +5,7 @@
 4. [Natalia Leite Vares](https://github.com/nataliavares)
 5. [Edson Gomes Martinelli](https://github.com/EdsonMartinelli)
 6. [Vitor Medeiros](https://github.com/HeyCenturies)
-7.
+7. [Eugênio Veras Maria](https://github.com/EugenioMaria)
 8.
 
 ## Horários
