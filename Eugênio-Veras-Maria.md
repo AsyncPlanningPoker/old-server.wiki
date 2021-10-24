@@ -16,7 +16,7 @@
 **Desenvolvimento do time:**
 
 - Definição do mínimo produto viável
-[[https://media.discordapp.net/attachments/889490542466048000/894770169317044224/unknown.png?width=1130&height=676]]
+![](https://media.discordapp.net/attachments/889490542466048000/894770169317044224/unknown.png?width=1130&height=676)
 
 **Desenvolvimento pareado:** (com Jessi e Edson)
 
