@@ -30,4 +30,4 @@
 
 # 4° Ciclo
 
-[25/10/2021] - Testes unitários das rotas relativas ao CRUD de histórias do Poker.
+[25/10/2021] - Testes unitários das rotas relativas ao CRUD de histórias do Poker. Merge dos testes para a develop
