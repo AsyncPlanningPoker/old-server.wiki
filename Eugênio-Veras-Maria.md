@@ -26,8 +26,4 @@
 - Token de usuário logado
 - Redirecionamento para login caso não esteja logado
 - Notificações do Angular
-
-
-# 3° Ciclo
-
-- Testes unitários
+- Testes unitários (Eugenio)
