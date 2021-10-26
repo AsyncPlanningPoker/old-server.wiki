@@ -25,3 +25,9 @@
 [18/10/2021] - Aula Docker && merge da branch heroku para develop
 
 [20/10/2021] - Review e merge dos pull requests
+
+[24/10/2021] - Testes unitários das rotas relativas ao CRUD do Poker
+
+# 4° Ciclo
+
+[25/10/2021] - Testes unitários das rotas relativas ao CRUD de histórias do Poker.
