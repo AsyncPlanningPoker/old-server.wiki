@@ -17,3 +17,4 @@
 # 2° Ciclo
 
 [14/10/2021] - Controllers e Routers para Story
+[27/10/2021] - Controller e Routers para Vote + Vote API
