@@ -2,8 +2,7 @@
 
 **Participação nas atividades:**
 
-[04/10/2021] - Definição da arquitetura e tecnologias
-
+[04/10/2021] - Definição da arquitetura e tecnologias <br /> 
 [06/10/2021] - Definição de tarefas a serem feitas pelo time.
 
 **Desenvolvimento pareado: (Vitor - Live Share)**
@@ -16,5 +15,5 @@
 
 # 2° Ciclo
 
-[14/10/2021] - Controllers e Routers para Story
+[14/10/2021] - Controllers e Routers para Story <br /> 
 [27/10/2021] - Controller e Routers para Vote + Vote API
