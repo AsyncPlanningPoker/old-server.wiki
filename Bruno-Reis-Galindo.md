@@ -12,3 +12,9 @@
 # 2° Ciclo
 
 [17/10/2021] - Ajustes criação de usuário autenticação
+
+
+
+[24/10/2021] - Serviço de email e confirmação de usuário
+
+[02/11/2021] - Recuperação de usuário
