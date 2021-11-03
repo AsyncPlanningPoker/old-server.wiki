@@ -21,4 +21,14 @@
 
 **Desenvolvimento individual:**
 
-[18/10/2021] - Controllers para Poker
+[18/10/2021] - Controllers e Routers para Poker
+
+# 3° Clico
+
+**Desenvolvimento pareado:**
+
+[27/10/2021] - Execução do projeto com as implementações e definição de próximos passos
+
+**Desenvolvimento individual:**
+
+[01/11/2021] - Estudo sobre implementações de Endpoints
