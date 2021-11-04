@@ -17,3 +17,10 @@
 
 [14/10/2021] - Controllers e Routers para Story <br /> 
 [27/10/2021] - Controller e Routers para Vote + Vote API
+
+# 3° Ciclo
+
+[04/11/2021] -Consulta de Pokers que o usuário participa <br />
+[04/11/2021] -Consulta de Pokers criado Pelo usuário <br />
+[04/11/2021] -Relacionar usuários para realizar votação em um poker <br />
+[04/11/2021] -Endpoint para trazer pokers com stories nao votadas pelo usuario
