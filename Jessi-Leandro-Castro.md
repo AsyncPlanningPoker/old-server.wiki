@@ -35,3 +35,5 @@
 ## 3º Ciclo
 
 **Contribuições individuais**
+
+[04/11/2021] - Foi adicionado e configurado o eslint com o prettier no projeto, todos os arquivos foram alterados aplicando as regras do linter. [Pull request](https://github.com/LabEs-2021-03/planning-poker-front/pull/21)
