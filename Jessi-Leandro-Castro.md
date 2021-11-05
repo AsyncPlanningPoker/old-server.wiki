@@ -38,5 +38,5 @@
 
 [04/11/2021] - Foi adicionado e configurado o eslint com o prettier no projeto, todos os arquivos foram alterados aplicando as regras do linter. [Pull request](https://github.com/LabEs-2021-03/planning-poker-front/pull/21).
 
-[05/11/2021] - Criei um template no backend para o email de recuperação de senha [Pull request](https://github.com/LabEs-2021-03/planning-poker-server/pull/16). Concluí no front o fluxo de recuperar senha, integrando com a API. 
+[05/11/2021] - Criei um template no backend para o email de recuperação de senha [Pull request](https://github.com/LabEs-2021-03/planning-poker-server/pull/16). Concluí no front o fluxo de recuperar senha, integrando com a API [Pull request](https://github.com/LabEs-2021-03/planning-poker-front/pull/25).
 
