@@ -31,3 +31,14 @@
 # 4° Ciclo
 
 [25/10/2021] - Testes unitários das rotas relativas ao CRUD de histórias do Poker. Merge dos testes para a develop
+
+[27/10/2021] - Desenvolvimento da documentação
+
+# 5° Ciclo
+
+[04/10/2021] - Desenvolvimento da documentação e merge da branch de documentação para a branch de desenvolvimento.
+
+# 6° Ciclo
+
+[08/10/2021] - Desenvolvimento dos testes de votos.
+
