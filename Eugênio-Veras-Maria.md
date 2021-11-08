@@ -20,10 +20,19 @@
 
 **Desenvolvimento pareado:** (com Jessi e Edson)
 
-(Trabalho principalmente no suporte aos colegas no desenvolvimento no Angular)
+- Revisão de código e estrutura do front
+- Testes unitários (Eugenio)
+
+Trabalho de suporte aos colegas no desenvolvimento no Angular
 - Tela de login
 - Tela de cadastro
 - Token de usuário logado
 - Redirecionamento para login caso não esteja logado
 - Notificações do Angular
-- Testes unitários (Eugenio)
+
+# 3° Ciclo
+
+- Revisão de código e estrutura do front
+- Correção de bugs unitários 
+- Finalização da estrutura dos "pokers"
+- User storys
