@@ -43,3 +43,7 @@
 **Desenvolvimento pareado:** (Jessi, Edson)
 
 [08/11/2021] - Alguns ajustes em diversas partes do código para melhorar o funcionamento e reativação de funcionalidades inativas após a aplicação de componentes carregados Lazy-Loading e reestruturação do sistema de pastas. [Pull request](https://github.com/LabEs-2021-03/planning-poker-front/pull/26)
+
+**Contribuições individuais**
+
+[09/11/2021] - Adicionei o NgRx (similar ao Redux do react), para ter contole global do estado do tema (dark / light). Criei um compnente Tag que é usado em poker-table. [Pull request](https://github.com/LabEs-2021-03/planning-poker-front/pull/30)
