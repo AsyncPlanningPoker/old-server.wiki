@@ -34,13 +34,12 @@
 
 ## 3º Ciclo
 
-**Desenvolvimento pareado:** (Jessi, Edson)
-
-[08/11/2021] - Alguns ajustes em diversas partes do código para melhorar o funcionamento e reativação de funcionalidades inativas após a aplicação de componentes carregados Lazy-Loading e reestruturação do sistema de pastas. [Pull request](https://github.com/LabEs-2021-03/planning-poker-front/pull/26)
-
 **Contribuições individuais**
 
 [04/11/2021] - Foi adicionado e configurado o eslint com o prettier no projeto, todos os arquivos foram alterados aplicando as regras do linter. [Pull request](https://github.com/LabEs-2021-03/planning-poker-front/pull/21).
 
 [05/11/2021] - Criei um template no backend para o email de recuperação de senha [Pull request](https://github.com/LabEs-2021-03/planning-poker-server/pull/16). Concluí no front o fluxo de recuperar senha, integrando com a API [Pull request](https://github.com/LabEs-2021-03/planning-poker-front/pull/25).
 
+**Desenvolvimento pareado:** (Jessi, Edson)
+
+[08/11/2021] - Alguns ajustes em diversas partes do código para melhorar o funcionamento e reativação de funcionalidades inativas após a aplicação de componentes carregados Lazy-Loading e reestruturação do sistema de pastas. [Pull request](https://github.com/LabEs-2021-03/planning-poker-front/pull/26)
