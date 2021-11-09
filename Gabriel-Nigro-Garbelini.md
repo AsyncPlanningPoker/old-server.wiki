@@ -36,9 +36,11 @@
 
 # 5° Ciclo
 
-[04/10/2021] - Desenvolvimento da documentação e merge da branch de documentação para a branch de desenvolvimento.
+[04/11/2021] - Desenvolvimento da documentação e merge da branch de documentação para a branch de desenvolvimento.
 
 # 6° Ciclo
 
-[08/10/2021] - Desenvolvimento dos testes de votos.
+[08/11/2021] - Desenvolvimento dos testes de votos.
+
+[09/11/2021] - Criado o Pull Request da branch votesTest para a develop. Feito merge e fechada a issue referente.
 
