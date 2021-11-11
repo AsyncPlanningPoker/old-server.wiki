@@ -11,7 +11,7 @@
 
 **Desenvolvimento individual:**
 
-[09/10/2021] - Implementação de modelo de dados armazenados no pokers e nas histórias
+[09/10/2021] - Implementação de modelo de dados armazenados no pokers e nas histórias (Back)
 
 # 2° Clico
 
@@ -21,7 +21,7 @@
 
 **Desenvolvimento individual:**
 
-[18/10/2021] - Controllers e Routers para Poker
+[18/10/2021] - Controllers e Routers para Poker (Back)
 
 # 3° Clico
 
@@ -32,3 +32,4 @@
 **Desenvolvimento individual:**
 
 [01/11/2021] - Estudo sobre implementações de Endpoints
+[10/11/2021] - Implementação de função de lembrar e-mail (Front)
