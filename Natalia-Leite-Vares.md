@@ -32,4 +32,5 @@
 **Desenvolvimento individual:**
 
 [01/11/2021] - Estudo sobre implementações de Endpoints
+
 [10/11/2021] - Implementação de função de lembrar e-mail (Front)
