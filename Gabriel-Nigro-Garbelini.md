@@ -32,7 +32,7 @@ Padronização de código via ESLint. [Commit](https://github.com/LabEs-2021-03/
 
 [24/10/2021] - Testes unitários das rotas relativas ao CRUD do Poker [Commit](https://github.com/LabEs-2021-03/planning-poker-server/commit/93a9bb992bbb8a55660dc3e7fad7874960ddb5df)
 
-[25/10/2021] - Testes unitários das rotas relativas ao CRUD de histórias do Poker. Merge dos testes para a develop.
+[25/10/2021] - Testes unitários das rotas relativas ao CRUD de histórias do Poker. Merge dos testes para a develop. [Commit](https://github.com/LabEs-2021-03/planning-poker-server/commit/93a9bb992bbb8a55660dc3e7fad7874960ddb5df)
 
 [27/10/2021] - Desenvolvimento da documentação
 
@@ -40,9 +40,9 @@ Padronização de código via ESLint. [Commit](https://github.com/LabEs-2021-03/
 
 **Desenvolvimento individual**
 
-[04/11/2021] - Desenvolvimento da documentação e merge da branch de documentação para a branch de desenvolvimento. [PR](https://github.com/LabEs-2021-03/planning-poker-server/pull/15)
+[04/11/2021] - Desenvolvimento da documentação e merge da branch de documentação para a branch de desenvolvimento. [PR#15](https://github.com/LabEs-2021-03/planning-poker-server/pull/15)
 
 [08/11/2021] - Desenvolvimento dos testes de votos.
 
-[09/11/2021] - Criado o Pull Request da branch votesTest para a develop. Feito merge e fechada a issue referente. [PR](https://github.com/LabEs-2021-03/planning-poker-server/pull/18)
+[09/11/2021] - Criado o Pull Request da branch votesTest para a develop. Feito merge e fechada a issue referente. [PR#18](https://github.com/LabEs-2021-03/planning-poker-server/pull/18)
 
