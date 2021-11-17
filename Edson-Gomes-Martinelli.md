@@ -22,4 +22,4 @@
 
 **Desenvolvimento individual:**
 
-[16/10/2021] - Adição de uma navbar que pode ser compartilhada por qualquer tela que precise. Atualização do serviço de autenticação que agora decodifica o JWT para obter informações não sensível passada através desse. Criação da tela de home que havia sido idealizada pelo Jessi no Figma, criação da uma dialog para criação de novos pokers. Criação de um existe sistema na navbar de log out.
+[16/10/2021] - Adição de uma navbar que pode ser compartilhada por qualquer tela que precise. Atualização do serviço de autenticação que agora decodifica o JWT para obter informações não sensível passada através desse. Criação da tela de home que havia sido idealizada pelo Jessi no Figma e  criação da uma dialog para criação de novos pokers. Criação de um sistema de log out na navbar.
