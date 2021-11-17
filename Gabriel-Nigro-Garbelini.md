@@ -16,6 +16,10 @@
 
 [07/10/2021] - Padronização de código via ESLint. [Commit](https://github.com/LabEs-2021-03/planning-poker-server/commit/e6c3d5f1b8abd5e8d105977ce00ecbbac299a5ce)
 
+[13/10/2021] - Estudo dos testes automatizados em node
+ 
+[14/10/2021] - Testes automatizados com Jest e supertest [Commit](https://github.com/LabEs-2021-03/planning-poker-server/commit/066bb76a140ae2510705f25372d103c96cdffe13)
+
 # 2° Clico
 
 **Atividades pareadas**(Bruno, Victor):
@@ -23,10 +27,6 @@
 [20/10/2021] - Review e merge dos pull requests. [PR#6](https://github.com/LabEs-2021-03/planning-poker-server/pull/6) [PR#7](https://github.com/LabEs-2021-03/planning-poker-server/pull/7)
 
 **Desenvolvimento individual:**
-
-[13/10/2021] - Estudo dos testes automatizados em node
- 
-[14/10/2021] - Testes automatizados com Jest e supertest [Commit](https://github.com/LabEs-2021-03/planning-poker-server/commit/066bb76a140ae2510705f25372d103c96cdffe13)
 
 [18/10/2021] - Aula Docker && merge da branch heroku para develop [Commit](https://github.com/LabEs-2021-03/planning-poker-server/commit/5602d44c813f795278b1d826e28c1dcd6d110747)
 
