@@ -18,7 +18,7 @@
 
 [13/10/2021] - Atualização do guard para impedir que um usuário logado tenha acesso à página de login ou signUp, atualização das rotas que agora tem mais sentido e um conserto nos validadores que agora além de terem as propriedades certas mostram ao usuário em qual aspecto sua entrada não é valida. Como uma pequena mudança, agora o formulário só é enviado para a rota caso esse seja válido.
 
-[20/10/2021] - Adicionado um novo interceptor para erros obtidos através de requisições HTTP, além disso adicionamos o angular-notifier ao projeto, permitindo agora que o usuário possa ver o resultado de suas requisições como, por exemplo, a confirmação de criação de conta.
+[20/10/2021] - Adicionado um novo interceptor para erros obtidos através de requisições HTTP, além disso adicionamos o angular-notifier ao projeto, permitindo agora que o usuário possa ver o resultado de suas requisições como, por exemplo a confirmação de criação de conta.
 
 **Desenvolvimento individual:**
 
