@@ -23,3 +23,7 @@
 **Desenvolvimento individual:**
 
 [16/10/2021] - Adição de uma navbar que pode ser compartilhada por qualquer tela que precise. Atualização do serviço de autenticação que agora decodifica o JWT para obter informações não sensível passada através desse. Criação da tela de home que havia sido idealizada pelo Jessi no Figma e  criação da uma dialog para criação de novos pokers. Criação de um sistema de log out na navbar.
+
+[28/10/2021] - Pequenas modificações nos nomes dos arquivos para melhorar sua identificação, mudanças no html e no css de diversas páginas para otimização além de uma mudança do design dessa páginas para melhorar a experiência do usuário.
+
+[03/11/2021] - Adição de um sistema de loading (progress bar) para tela de login e sign up, além de mudanças nos serviços onde o CoreModule exportava todos esses serviços para todos os módulos, agora cada módulo pode exportar o serviço que deseja através da opção providers. Além disso, modificação na localização dos interceptor que anteriormente eram exportados pelo CoreModule, agora são passados diretamente no providers da raiz do projeto.
