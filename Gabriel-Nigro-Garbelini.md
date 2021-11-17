@@ -14,7 +14,7 @@
 
 [07/10/2021] - Autenticação com json web tokens (JWT) e middleware que "protege" as rotas que necessitam de autenticação. [Commit](https://github.com/LabEs-2021-03/planning-poker-server/commit/2f578e5babd2829b372020ba2580dfff3a893457)
 
-Padronização de código via ESLint. [Commit](https://github.com/LabEs-2021-03/planning-poker-server/commit/e6c3d5f1b8abd5e8d105977ce00ecbbac299a5ce)
+[07/10/2021] - Padronização de código via ESLint. [Commit](https://github.com/LabEs-2021-03/planning-poker-server/commit/e6c3d5f1b8abd5e8d105977ce00ecbbac299a5ce)
 
 # 2° Clico
 
