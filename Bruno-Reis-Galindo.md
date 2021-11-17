@@ -14,7 +14,7 @@
 [17/10/2021] - Ajustes criação de usuário autenticação
 
 
-# X° Ciclo
+# 3° Ciclo
 
 [24/10/2021] - Serviço de email e confirmação de usuário
 
