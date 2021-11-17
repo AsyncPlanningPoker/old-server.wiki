@@ -27,3 +27,8 @@
 [28/10/2021] - Pequenas modificações nos nomes dos arquivos para melhorar sua identificação, mudanças no html e no css de diversas páginas para otimização além de uma mudança do design dessa páginas para melhorar a experiência do usuário.
 
 [03/11/2021] - Adição de um sistema de loading (progress bar) para tela de login e sign up, além de mudanças nos serviços onde o CoreModule exportava todos esses serviços para todos os módulos, agora cada módulo pode exportar o serviço que deseja através da opção providers. Além disso, modificação na localização dos interceptor que anteriormente eram exportados pelo CoreModule, agora são passados diretamente no providers da raiz do projeto.
+
+# 3º Ciclo
+**Desenvolvimento pareado: (Jessi, Edson)**
+[08/11/2021] - Ajuste em funcionalidades que não permitiam a navegação feita através da URL feita por usuários não autenticados (impossibilitando ações como sign up e recuperação de senha feitas através da URL). Reativação da função de guard e um reajuste na mesma visto o novo sistema de rotas com carregamento Lazy-Loading. Retirada dos providers de todos os módulos que são carregados de modo Lazy, pois ao fazer isso os interceptors da raiz eram sobrescritos e consequentemente ignorados.
+  
