@@ -39,6 +39,10 @@
 
 **Desenvolvimento individual:**
 
+[10/11/2021] - Criação de relacionamentos no back-end entre a tabela de Users e Pokers onde havia um relacionamento 1:N dado a criação de um poker e um N:M dado a participação desses usuários no poker, criação de chaves estrangeiras e reformulação das funções de rotas para se adequarem à esse novo contexto.
+
+[17/11/2021] - Criação de relacionamentos entre Pokers e Stories e entre Stories e Rounds, ambos possuindo relacionamento 1:N. Criação do relacionamento entre Rounds e PokerUser (tabela feita a partir do relacionamento N:M entre Pokers e Users), que derivou a nova tabela Vote.
+Criação de trigger para Stories que cria seu primeiro Rounds logo após a sua criação. Criação de trigger para Rounds que cria as instâncias de Vote referentes aos usuários que participam daquele Poker (PokerUser) esperando um update dessa instância para tomar a decisão.
 
 
 
