@@ -32,4 +32,14 @@
 **Desenvolvimento pareado: (Jessi, Edson)**
 
 [08/11/2021] - Ajuste em funcionalidades que não permitiam a navegação feita através da URL feita por usuários não autenticados (impossibilitando ações como sign up e recuperação de senha feitas através da URL). Reativação da função de guard e um reajuste na mesma visto o novo sistema de rotas com carregamento Lazy-Loading. Retirada dos providers de todos os módulos que são carregados de modo Lazy, pois ao fazer isso os interceptors da raiz eram sobrescritos e consequentemente ignorados.
+
+**Desenvolvimento pareado: (Natalia, Edson)**
+
+[10/11/2021] - Criação da função de lembrar email no login.
+
+**Desenvolvimento individual:**
+
+
+
+
   
