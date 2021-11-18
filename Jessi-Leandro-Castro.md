@@ -46,4 +46,12 @@
 
 **Contribuições individuais**
 
-[09/11/2021] - Adicionei o NgRx (similar ao Redux do react), para ter contole global do estado do tema (dark / light). Criei um compnente Tag que é usado em poker-table. [Pull request](https://github.com/LabEs-2021-03/planning-poker-front/pull/30)
+[09/11/2021] - Adicionei o NgRx (similar ao Redux do react), para ter contole global do estado do tema (dark / light). Criei um compnente Tag que é usado em poker-table. [Pull request](https://github.com/LabEs-2021-03/planning-poker-front/pull/30).
+
+
+## 4º Ciclo
+
+**Contribuições individuais**
+
+[18/11/2021] - Adicionei a fincionaçidade de exibir em tela os players de um poker e adicionar um novo player ao poker. [Pull request](https://github.com/LabEs-2021-03/planning-poker-front/pull/35).
+
