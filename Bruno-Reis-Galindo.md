@@ -28,3 +28,5 @@
 
 [17/11/2021] - Review de pull requests e testes de validação.
 
+[24/11/2021] - Adicionado lógica para abrir/fechar Poker. [Commit1](https://github.com/LabEs-2021-03/planning-poker-server/commit/bfcf20c4c48418b1954a626397e83abdb135359a) 
+
