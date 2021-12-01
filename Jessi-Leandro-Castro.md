@@ -58,3 +58,5 @@
 [22/11/2021 e 24/11/2021] - Adiconei de criar e listar as histórias de um poker, para isso criei uma nova rota ("poker/:idPoker"), que renderiza uma tela com o nome do porker, um botão que abre um dialog com um formulário para criar uma nova história e um componente que lista as histórias do usuário, conformne a imagem a baixo. [Pull request](https://github.com/LabEs-2021-03/planning-poker-front/pull/36)
 
 ![image](https://user-images.githubusercontent.com/50411657/143243977-b263e9f0-77c4-49d6-995d-c7202f4b8da1.png)
+
+[01/12/2021] - Integração com o back-end para concluir as votações. [commit](https://github.com/LabEs-2021-03/planning-poker-front/pull/37/commits/acd92b48b315dcb21dfdd3ea5612b7d688fa6e00). Foi necessário algumas correções no back-end. [Pull request](https://github.com/LabEs-2021-03/planning-poker-server/pull/22) 
