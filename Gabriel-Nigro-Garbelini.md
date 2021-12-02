@@ -48,8 +48,12 @@
 
 # 4° Ciclo
 
-[24/11/2021] - Adequação dos testes.
-
 **Atividades Coletivas**
+
 [17/11/2021] - Mob
+
+
+**Desenvolvimento individual**
+
+[24/11/2021] - Adequação dos testes.
 
