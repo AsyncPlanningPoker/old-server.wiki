@@ -46,10 +46,10 @@
 
 [09/11/2021] - Criado o Pull Request da branch votesTest para a develop. Feito merge e fechada a issue referente. [PR#18](https://github.com/LabEs-2021-03/planning-poker-server/pull/18)
 
+# 4° Ciclo
+
 [24/11/2021] - Adequação dos testes.
 
 **Atividades Coletivas**
 [17/11/2021] - Mob
-
-
 
