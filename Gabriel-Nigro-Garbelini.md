@@ -55,5 +55,5 @@
 
 **Desenvolvimento individual**
 
-[24/11/2021] - Adequação dos testes.
+[24/11/2021 e 01/12/2021] - Adequação dos testes.
 
