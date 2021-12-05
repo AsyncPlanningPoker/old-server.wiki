@@ -30,7 +30,7 @@
 
 [24/11/2021] - Adicionado lógica para abrir/fechar Poker. [Commit1](https://github.com/LabEs-2021-03/planning-poker-server/commit/bfcf20c4c48418b1954a626397e83abdb135359a) 
 
-[05/12/2021] - Adicionado resultado de poker. [Commit1](https://github.com/LabEs-2021-03/planning-poker-server/commit/a8e0b1c55b4e28e1a77acaa6247d1c5aa6052fb3
+[05/12/2021] - Adicionado resultado de poker. [Commit1](https://github.com/LabEs-2021-03/planning-poker-server/commit/a8e0b1c55b4e28e1a77acaa6247d1c5aa6052fb3)
 
 
 
