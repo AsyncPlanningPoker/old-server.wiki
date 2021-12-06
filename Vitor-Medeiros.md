@@ -12,12 +12,12 @@
 
 # 3° Ciclo
 
-[04/11/2021] -Consulta de Pokers que o usuário participa <br /> - [PR](https://github.com/LabEs-2021-03/planning-poker-server/pull/14)
-[04/11/2021] -Consulta de Pokers criado Pelo usuário <br /> - [PR](https://github.com/LabEs-2021-03/planning-poker-server/pull/14)
-[04/11/2021] -Relacionar usuários para realizar votação em um poker <br /> - [PR](https://github.com/LabEs-2021-03/planning-poker-server/pull/13)
+[04/11/2021] -Consulta de Pokers que o usuário participa  - [PR](https://github.com/LabEs-2021-03/planning-poker-server/pull/14) <br />
+[04/11/2021] -Consulta de Pokers criado Pelo usuário - [PR](https://github.com/LabEs-2021-03/planning-poker-server/pull/14)  <br />
+[04/11/2021] -Relacionar usuários para realizar votação em um poker  - [PR](https://github.com/LabEs-2021-03/planning-poker-server/pull/13) <br />
 [04/11/2021] -Endpoint para trazer pokers com stories nao votadas pelo usuario - [PR](https://github.com/LabEs-2021-03/planning-poker-server/pull/14)
 
 # 4° Ciclo
 
-[17/11/2021] - Review de PRs e unit tests.
+[17/11/2021] - Review de PRs e unit tests. <br />
 [22/11/2021-24/11/2021] - Estudo de Novas ferramentas para IntegTest e modelagem
