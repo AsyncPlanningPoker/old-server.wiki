@@ -36,3 +36,11 @@ Trabalho de suporte aos colegas no desenvolvimento no Angular
 - Correção de bugs unitários 
 - Finalização da estrutura dos "pokers"
 - User storys
+
+# 4° Ciclo
+
+- Revisão de código e estrutura do front
+- Correção de bugs unitários 
+- Testes automáticos, finalização com foco em 75% de code coverage
+- Interceptador de loading para mostrar tela de "Aguarde..." ao usuário
+- Testes manuais das funcionalidades
