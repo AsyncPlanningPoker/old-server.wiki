@@ -44,3 +44,4 @@ Trabalho de suporte aos colegas no desenvolvimento no Angular
 - Testes automáticos, finalização com foco em 75% de code coverage
 - Interceptador de loading para mostrar tela de "Aguarde..." ao usuário
 - Testes manuais das funcionalidades
+- Ajustes em pequenas funcionalidades para melhor usabilidade
