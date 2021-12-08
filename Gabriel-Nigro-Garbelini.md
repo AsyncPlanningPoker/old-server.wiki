@@ -52,8 +52,8 @@
 
 [17/11/2021] - Mob
 
-
 **Desenvolvimento individual**
 
 [24/11/2021 e 01/12/2021] - Adequação dos testes.
 
+[08/12/2021] - Acompanhamento e review do desenvolvimento dos testes modularizados, ou seja, testes específicos para os controllers, os quais foram desenvolvidos pelo @Jessi. Assim, criado o [PR#25](https://github.com/LabEs-2021-03/planning-poker-server/pull/25), feita a review e mergeado para a develop.
