@@ -59,4 +59,6 @@
 
 ![image](https://user-images.githubusercontent.com/50411657/143243977-b263e9f0-77c4-49d6-995d-c7202f4b8da1.png)
 
-[01/12/2021] - Integração com o back-end para concluir as votações. [commit](https://github.com/LabEs-2021-03/planning-poker-front/pull/37/commits/acd92b48b315dcb21dfdd3ea5612b7d688fa6e00). Foi necessário algumas correções no back-end. [Pull request](https://github.com/LabEs-2021-03/planning-poker-server/pull/22) 
+[01/12/2021] - Integração com o back-end para concluir as votações. [commit](https://github.com/LabEs-2021-03/planning-poker-front/pull/37/commits/acd92b48b315dcb21dfdd3ea5612b7d688fa6e00). Foi necessário algumas correções no back-end. [Pull request](https://github.com/LabEs-2021-03/planning-poker-server/pull/22).
+
+[08/12/20121] - Anguns ajustes nos testes do beck-end. [commit](https://github.com/LabEs-2021-03/planning-poker-server/commit/beb78786280ed5daf79e736a5c4a74a1377f744d) 
